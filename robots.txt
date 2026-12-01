@@ -1,5 +1,14 @@
 User-agent: *
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 Sitemap: https://giladr1979.github.io/lacquer-ledger/sitemap.xml
 Sitemap: https://giladr1979.github.io/petalpull/sitemap.xml
