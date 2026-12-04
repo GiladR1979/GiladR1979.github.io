@@ -10,5 +10,6 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+Sitemap: https://giladr1979.github.io/sitemap.xml
 Sitemap: https://giladr1979.github.io/lacquer-ledger/sitemap.xml
 Sitemap: https://giladr1979.github.io/petalpull/sitemap.xml
