@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Apps by Gilad Ronen — Lacquer Ledger &amp; PetalPull</title>
-  <meta name="description" content="iOS and web apps by Gilad Ronen hosted on GitHub Pages: Lacquer Ledger nail polish tracker and PetalPull florist recipe and stem pull planner.">
+  <meta name="description" content="Compare nail polish shades with Lacquer Ledger or plan a wedding stem order with PetalPull. Try a free example in your browser or get the apps for iPhone.">
   <meta name="google-site-verification" content="F5Sdmsm7UvyeLJ_fXqEmeBqlbJ0hNNnhtqgZ2QPtwdA">
   <link rel="canonical" href="https://giladr1979.github.io/">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://giladr1979.github.io/sitemap.xml">
@@ -15,7 +15,7 @@
       {
         "@type": "CollectionPage",
         "name": "Apps by Gilad Ronen — Lacquer Ledger & PetalPull",
-        "description": "Hub page linking Lacquer Ledger and PetalPull guides and sitemaps on GitHub Pages.",
+        "description": "Free interactive examples, guides and iPhone downloads for Lacquer Ledger and PetalPull.",
         "url": "https://giladr1979.github.io/",
         "inLanguage": "en",
         "author": {
@@ -28,14 +28,56 @@
     ]
   }
   </script>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#fcfaf5;color:#272422;font:17px/1.5 system-ui,-apple-system,sans-serif}
+    main,footer,header{max-width:994px;margin:auto;padding:0 26px}
+    header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}
+    header{padding-block:30px;border-bottom:1px solid #ded8d1}
+    a{color:inherit;text-underline-offset:4px}
+    a:focus-visible{outline:3px solid #225adc;outline-offset:5px}
+    h1,h2{font:500 clamp(36px,6vw,62px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:0}
+    h1{margin:46px 0 32px}
+    h2{font-size:clamp(30px,4vw,41px)}
+    section{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    article{--ink:#692645;display:flex;flex-direction:column;align-items:flex-start;border-radius:26px;background:#f7e6ed;padding:clamp(20px,3vw,36px);color:var(--ink)}
+    article+article{--ink:#214838;background:#e5eee5}
+    img{border-radius:20px;margin-bottom:25px}
+    p{margin:16px 0}
+    .example{font-size:16px;font-weight:650;margin-bottom:30px}
+    .offer{margin-top:auto;width:100%;border-top:1px solid #0002;font-size:15px;padding:20px 0}
+    .actions{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;font-size:15px;font-weight:600}
+    .get{background:var(--ink);padding:13px 20px;color:white;border-radius:30px;text-decoration:none}
+    a:hover{text-decoration:underline;text-decoration-thickness:2px}
+    footer{padding-block:32px;color:#514d47;font-size:14px}
+    @media(max-width:710px){section{grid-template-columns:1fr}main,footer,header{padding-inline:16px}h1{margin:26px 0}header{padding-block:18px}img{width:58px;height:auto;margin-bottom:16px}}
+  </style>
 </head>
-<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1d1d1f">
-  <h1>Apps by Gilad Ronen</h1>
-  <p>Explore the iOS apps, practical guides, and documentation hosted here on GitHub Pages, or visit <a href="https://gilad-ronen.vercel.app/">Gilad Ronen's full app portfolio</a>.</p>
-  <ul>
-    <li><strong><a href="https://giladr1979.github.io/lacquer-ledger/">Lacquer Ledger</a></strong> — Nail polish inventory, bottle dupe finder, wear log, and destash checklist (<a href="https://giladr1979.github.io/lacquer-ledger/guides/">Lacquer Ledger Guides</a>)</li>
-    <li><strong><a href="https://giladr1979.github.io/petalpull/">PetalPull</a></strong> — Florist recipe software, stem pull sheets, wedding stem counts, and costing guides (<a href="https://giladr1979.github.io/petalpull/guides.html">PetalPull Guides</a>)</li>
-  </ul>
-  <p><a href="https://giladr1979.github.io/sitemap.xml">Root Sitemap Index</a> · <a href="https://gilad-ronen.vercel.app/">Gilad Ronen Portfolio</a></p>
+<body>
+<header><strong>Gilad Ronen</strong><a href="https://gilad-ronen.vercel.app/#work">All five apps ↗</a></header>
+<main>
+  <h1>Two apps you can try here.</h1>
+  <section aria-label="iPhone apps">
+    <article>
+      <img src="lacquerledger-icon.webp" width="80" height="80" alt="">
+      <h2><a href="/lacquer-ledger/">Lacquer Ledger</a></h2>
+      <p>Is that burgundy already on your shelf? Check a shade against your collection before buying another bottle.</p>
+      <a class="example" href="/lacquer-ledger/">Compare sample shades →</a>
+      <div class="offer"><strong>Track 20 bottles free.</strong> A single Pro purchase adds unlimited bottles, color comparisons and CSV import.</div>
+      <div class="actions"><a class="get" href="https://apps.apple.com/app/id6790280497?pt=118863620&amp;ct=hub_ll&amp;mt=8" aria-label="Get Lacquer Ledger on the App Store">Get for iPhone</a>
+      <a href="/lacquer-ledger/guides/">Collector guides</a></div>
+    </article>
+    <article>
+      <img src="petalpull-icon.webp" width="80" height="80" alt="">
+      <h2><a href="/petalpull/">PetalPull</a></h2>
+      <p>Two more tables at the wedding? Update the centerpiece count and see how many stems to pull for the whole order.</p>
+      <a class="example" href="/petalpull/#wedding">Plan a sample wedding →</a>
+      <div class="offer"><strong>Save 3 recipes free.</strong> Full stem pull sheets are included. Buy Pro once for unlimited recipes and printable 5×7 station cards.</div>
+      <div class="actions"><a class="get" href="https://apps.apple.com/app/id6790680340?pt=118863620&amp;ct=hub_pp&amp;mt=8" aria-label="Get PetalPull on the App Store">Get for iPhone</a>
+      <a href="/petalpull/guides.html">Florist guides</a></div>
+    </article>
+  </section>
+</main>
+<footer><a href="https://gilad-ronen.vercel.app/">Gilad Ronen’s portfolio</a><a href="/sitemap.xml">Sitemap</a></footer>
 </body>
 </html>
